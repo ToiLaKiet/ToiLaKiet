@@ -6,8 +6,6 @@
     Hello there! I'm
     <b><a href="https://toilakiet.github.io/">Kiet</a></b> 👋.     
     <br><br>
-    I'm Founder@<a href="https://github.com/orgs/Lukraft-Inc">Lukraft</a>
-    <br><br>
     There is one quote I want to live by: 
     <i>“stay hungry, stay foolish”</i> - Steve Jobs, 2005.
   </samp>
